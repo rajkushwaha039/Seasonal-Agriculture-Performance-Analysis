@@ -95,8 +95,8 @@ The dataset contains **4,000 farm-level records** with **28 columns**, covering:
 
 ### Option 2: Local Jupyter Notebook
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/himashush0/Seasonal-Agriculture-Performance-Analysis.git
+cd Seasonal-Agriculture-Performance-Analysis
 pip install pandas numpy matplotlib seaborn scipy jupyter
 jupyter notebook Seasonal_Agriculture_Performance_Analysis.ipynb
 ```
